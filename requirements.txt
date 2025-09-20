@@ -1,0 +1,9 @@
+# Production dependencies for Flask app
+Flask>=2.3,<3
+Flask-Cors>=3.0
+psutil>=5.9
+python-dotenv>=1.0
+# Optional LLM client
+google-generativeai
+# Production WSGI server
+gunicorn>=21.2
